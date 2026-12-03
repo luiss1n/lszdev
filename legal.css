@@ -41,6 +41,25 @@
   font-size: 14px;
   margin-bottom: 32px;
 }
+.privacy-data {
+  margin: 24px 0;
+}
+.privacy-data dt {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-weight: 700;
+}
+.privacy-data dd {
+  margin: 8px 0 0;
+  color: #c9c2c5;
+}
+.privacy-data strong {
+  color: var(--text);
+}
+.legal-main a {
+  overflow-wrap: anywhere;
+}
 .legal-main a,
 .legal-header > a:last-child {
   text-decoration: underline;
